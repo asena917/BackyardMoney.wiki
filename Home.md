@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html>
+
+
 <head>
     <link rel="icon" href="https://drive.google.com/thumbnail?id=1rFqidjqL4Ul0i529FZ-p-R04BL-0BnIS">
 </head>
@@ -421,4 +421,3 @@
 
 <br>
 <img src="https://lh3.googleusercontent.com/d/1BspUwoVCdJ8cahh7WHFNR5rJJWAHb5LJ" alt="28 Eldorado Rd Chelmsford MA">
-</html>
