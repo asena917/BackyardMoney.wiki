@@ -5,8 +5,6 @@
 </head>
 <img src="https://drive.google.com/thumbnail?id=1rFqidjqL4Ul0i529FZ-p-R04BL-0BnIS" alt="BackyardMoney.com"> <br>
 <a href="https://drive.google.com/file/d/1BV-fRlZ471ZC8rMmaRuA6ITu33GSozeq/view?usp=sharing">PDF report</a>
-<script type="module" src="https://md-block.verou.me/md-block.js"></script>
-<md-block>
 
     # ADU Property Assessment
     ## 28 Eldorado Road, Chelmsford, Massachusetts
@@ -420,7 +418,7 @@
     **Date:** July 3, 2025  
     **Next Review Date:** [To be scheduled after initial due diligence phase]
 
-</md-block>
+
 <br>
 <img src="https://lh3.googleusercontent.com/d/1BspUwoVCdJ8cahh7WHFNR5rJJWAHb5LJ" alt="28 Eldorado Rd Chelmsford MA">
 </html>
